@@ -1,0 +1,21 @@
+# Troubleshooting
+
+## Desktop Freezing
+- If your desktop is freezing frequently, try restarting your computer and checking for software updates.
+- Ensure your device drivers are up to date.
+- If the issue persists, contact support with your device details and operating system version.
+
+## Slow Performance
+- Close unnecessary applications and browser tabs.
+- Run a malware scan.
+- Check for available system updates.
+
+# Legal & Compliance
+
+## Data Privacy
+- Do not share personal or sensitive information in public forums or tickets.
+- All responses must comply with company privacy policy and applicable laws.
+
+## Brand Guidelines
+- Responses should be professional, accurate, and aligned with brand messaging.
+- Avoid making promises or statements that are not approved by legal or compliance teams.

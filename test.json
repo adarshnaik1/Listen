@@ -1,0 +1,47 @@
+[
+    {
+        "ticket_title": "Is this text from Apple a scam?",
+        "date": "2023-10-01T12:00:00Z",
+        "content": "Hi guys I received this text today. Is this a scam? I haven’t responded but I did check my account and cards and I found nothing. Can anyone tell me pls if this a scam? “Apple Account Security Alert\n\nWe have detected unusual activity on your Apple ID associated with a transaction at “Apple Store - CA” for $143.95, made via Apple Pay (pre-authorization). Additionally, we observed suspicious sign-in attempts and an Apple Pay activation request.\n\nTo protect your account, these actions have been temporarily placed on hold. Please note: your photos, data, payment information, and linked cards could be at risk.\n\nIf you did not initiate this activity, we strongly recommend contacting Apple Support immediately to verify your account and prevent unauthorized charges.\n\n📞 Call Apple Support: +18665585754\n🔗 Visit: https://support.apple.com/billing\n\nFailure to act promptly may result in the charge being processed and irreversible.\n\nThank you for your attention to this matter.\n– Apple Support Team",
+        "priority": "Low",
+        "team_assigned": "Social Media Monitoring",
+        "tone": "fear",
+        "urgency": "high"
+    },
+    {
+        "ticket_title": "Im in hysterics, I was wrongly instructed by Apple tech staff to back up my iBooks and reinstall the app that was crashing. Nothing saved and all of the data is gone!!",
+        "date": "2023-10-01T12:00:00Z",
+        "content": "*EDIT* SUCCESS!! We restored a backup on a different device and it was all there!! Thanks for all your suggestions, especially those who suggested the back-up restore option! \n\nI was assured my PDFs were backed up. They are gone. Help. I’m a scientist and I just lost ALL of my reading material from the last 3 years. We’ve tried everything and nothing has worked. Is there hope? Everything was backed up and I specifically made sure ICloud was turned on, it should be backed up!! The file names came up but NOTHING was recovered. The tech staff basically instructed me to delete a piece of my life and they were not even apologetic. It backed up NOTHING, it looks like not a single thing was backed up from the app. It’s an iPad 6th generation. I’m in Adelaide South Australia.",
+        "priority": "High",
+        "team_assigned": "Social Media Monitoring",
+        "tone": "neutral",
+        "urgency": "high"
+    },
+    {
+        "ticket_title": "Apple Support or Super Scam? Red arrow on my iPhone!",
+        "date": "2023-10-01T12:00:00Z",
+        "content": "Got a call from “Apple Support” (Austin area code, (512) 884-5022). Caller claimed to be “Graham from Engineering,” had an American accent, and referenced a real Apple support ticket I had about syncing my Apple Watch to my iPhone— including my watch’s activation date and specific case details.\n\nWhat blows my mind: They walked me through sending an analytics diagnostic • I got what looked like a real Apple push notification • Then a red arrow appeared on my iPhone screen, moving and pointing at Settings—I swear I didn’t install any remote app or profile • They did the same with my watch using accessibility • I’m tech-savvy and triple-checked for apps/profiles—nothing weird there\n\nIs this even possible for Apple (or anyone) to do? Or did I get scammed by someone with advanced tools? Could it actually have been a real Apple engineer? I’ve read everywhere that this capability just isn’t possible on iOS unless you install a special app.",
+        "priority": "Low",
+        "team_assigned": "Social Media Monitoring",
+        "tone": "surprise",
+        "urgency": "low"
+    },
+    {
+        "ticket_title": "Why doesn’t Apple just take the money WHEN you make the purchase?",
+        "date": "2023-10-01T12:00:00Z",
+        "content": "I’m trying to download a free app but I can’t, because apparently I owe about $17.59 to Apple iTunes for purchases I THOUGHT were being taken straight out of my account when I made them. I scrolled through this subreddit and figured out it’s because of this owed debt that I can’t download any apps until it’s resolved. I have enough money in my account right now to cover it but it still won’t allow me to do so. Does anyone know how I can just pay Apple what I owe? And conversely does anyone know why they don’t take their payments immediately?",
+        "priority": "Low",
+        "team_assigned": "Social Media Monitoring",
+        "tone": "neutral",
+        "urgency": "high"
+    },
+    {
+        "ticket_title": "I got an apple watch se 2 (gps) version as a gift. I'm an android user",
+        "date": "2023-10-01T12:00:00Z",
+        "content": "So I got an apple watch se 2 as a gift from my uncle. The problem is I don't have an iphone, I'm an Android user. I'm in high school currently, my parents were supposed to buy me a phone only after high school just like they did with my sister I never really had any problem with this. But I got gifted a basic but good enough samsung phone from my other uncle. And like a week ago got gifted an apple watch from my other uncle.\n\nSo I cant use this watch now cant even check the fuckin time. Cant pair it as a family member's device as it is a gps only model. As a lifelong apple hater i don't know what should i do. Does anyone have a solution other than buyiing an iphone/ipad/macbook?",
+        "priority": "Low",
+        "team_assigned": "Social Media Monitoring",
+        "tone": "neutral",
+        "urgency": "high"
+    }
+]

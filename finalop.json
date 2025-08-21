@@ -1,0 +1,67 @@
+[
+    {
+        "ticket_title": "Possible Scam Alert from Apple",
+        "date": "2023-10-01T12:00:00Z",
+        "content": "Received a text claiming to be from Apple regarding unusual activity on my Apple ID involving a $143.95 transaction via Apple Pay. The message warned about risks to my personal data and suggested contacting Apple Support for account verification.",
+        "priority": "Low",
+        "team_assigned": "Social Media Monitoring",
+        "tone": "neutral",
+        "urgency": "high",
+        "issue_summary": "User received a suspicious message regarding potential unauthorized activity on their Apple account.",
+        "environment_details": "N/A",
+        "category": "Others",
+        "status": "unresolved"
+    },
+    {
+        "ticket_title": "Data Loss After Apple Support Instructions",
+        "date": "2023-10-01T12:00:00Z",
+        "content": "User mistakenly deleted crucial iBooks data based on instructions from Apple tech support, after assurances of a backup. All reading material from the past 3 years is reported lost. User is seeking recovery options.",
+        "priority": "High",
+        "team_assigned": "Social Media Monitoring",
+        "tone": "neutral",
+        "urgency": "high",
+        "issue_summary": "User lost important PDF files after following incorrect guidance from Apple Support about data backup.",
+        "environment_details": "iPad 6th generation, Adelaide, South Australia",
+        "category": "Software",
+        "status": "unresolved"
+    },
+    {
+        "ticket_title": "Questionable Call from 'Apple Support'",
+        "date": "2023-10-01T12:00:00Z",
+        "content": "Received a call from someone claiming to be from Apple Support, discussing my Apple Watch. They performed actions that appeared legitimate but raised concerns about potential advanced scamming techniques.",
+        "priority": "Low",
+        "team_assigned": "Social Media Monitoring",
+        "tone": "neutral",
+        "urgency": "low",
+        "issue_summary": "User questioned the legitimacy of a call from purported Apple Support concerning their device after experiencing suspicious activities.",
+        "environment_details": "iPhone",
+        "category": "Others",
+        "status": "unresolved"
+    },
+    {
+        "ticket_title": "Issues with Apple Payment Process",
+        "date": "2023-10-01T12:00:00Z",
+        "content": "User is unable to download a free app due to an outstanding balance of $17.59 owed to Apple iTunes. Seeking guidance on payment options to regain access to the App Store.",
+        "priority": "Low",
+        "team_assigned": "Social Media Monitoring",
+        "tone": "neutral",
+        "urgency": "high",
+        "issue_summary": "User is barred from downloading apps due to unresolved payment issues with Apple.",
+        "environment_details": "N/A",
+        "category": "Others",
+        "status": "unresolved"
+    },
+    {
+        "ticket_title": "Incompatible Apple Watch for Android User",
+        "date": "2023-10-01T12:00:00Z",
+        "content": "User received an Apple Watch SE 2 as a gift but cannot use it due to being an Android user. Seeking alternative solutions other than purchasing an Apple device.",
+        "priority": "Low",
+        "team_assigned": "Social Media Monitoring",
+        "tone": "neutral",
+        "urgency": "high",
+        "issue_summary": "User has an Apple Watch they cannot use due to lack of an iPhone.",
+        "environment_details": "Samsung phone",
+        "category": "Others",
+        "status": "unresolved"
+    }
+]

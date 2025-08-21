@@ -1,0 +1,42 @@
+[  
+  {  
+    "ticket_title": "Is Microsoft Defender \"enough\" for basic virus and malware protection on a home PC?",  
+    "date": "2023-03-25",  
+    "content": "Basically the title.  From everything I read online it sounds like Defender is adequate as comprehensive protection for most folks.  Obviously, if you're clicking links willy nilly or need more advanced protection, you probably need other tools - but for the casual, home user do you all feel Defender is \"enough\".\n\nMostly asking for my Mom.  I've spent my career in tech so personally I'm to the point I feel it's enough for my home PC.  But Mom's from a generation that is scared of everything and has a hard time taking me at just my word - so any links to reports or recommendations would be appreciated.  I've done a fair amount of searching, but haven't come across anything I think would make sense to her.\n\nThanks!\n\nUPDATE: Thank you everyone for the replies.  I do work in tech and definitely have coached her, informed her and shamed her (lol) into safe habits.  She's older but definitely logical and detail oriented so she gets it.  It's more a somewhat outdated perspective that you \"need\" something extra on top of Windows (she was a Norton user \"back in the day\").  I really appreciate all the feedback and sharing with her the responses I got here have made her a lot more comfortable just relying on Defender.",  
+    "priority": "Medium",  
+    "team_assigned": "Social Media Monitoring",  
+    "Sentiment": "Fine"  
+  },  
+  {  
+    "ticket_title": "Error code 0x8007003B when trying to login to Microsoft store and Xbox app on PC.",  
+    "date": "2023-03-25",  
+    "content": "It’s been over a month, and I’m still struggling to understand what these errors mean. Every time I try to login to my Microsoft store and the Xbox app on PC using my Microsoft account, it always give me the error code 0x8007003B “Something went wrong. Please try again later”. My microsoft account did get compromised/hacked before this, so I made a new Microsoft account using the same email that was used in my compromised/hacked Microsoft account. Any idea how to solve this issue?",  
+    "priority": "Low",  
+    "team_assigned": "Social Media Monitoring",  
+    "Sentiment": "Dissatisfied"  
+  },  
+  {  
+    "ticket_title": "I'm a student whose school provides Microsoft while I attend, I'm graduating, and I will lose the account, what happens to the data?",  
+    "date": "2023-03-24",  
+    "content": "Hi! I know nothing about tech!\n\nMy school provides a Microsoft pack when you attend the school (you can access it on own devices, outside of school time etc) however, we are all aware we lose it when we graduate. I really want to keep all those files, I used word to write both fiction (I enjoy writing) and reports for school that I do want to keep as they're interesting, and I put a lot of work into them.\n\nI'll be re-subscribing to word after I'm kicked off the school's package, so I will have a new word account under a new “identity”. Is it possible to transfer all my data to the new account if I am not an admin on my previous account (school holds all control)?  Can I save the data in some way that means I can at least read and duplicate the text into new files? \n\nI just want to keep the files, at least having access to them would be amazing!! Thank you so much!",  
+    "priority": "Low",  
+    "team_assigned": "Social Media Monitoring",  
+    "Sentiment": "Dissatisfied"  
+  },  
+  {  
+    "ticket_title": "MICROSOFT STORE login code not sending",  
+    "date": "2023-03-24",  
+    "content": "New to the PC world \n\n  \nTrying to match Xbox and Microsoft store accounts \n\n  \nTrying to sign into Microsoft store and get this message when I populate email address \n\nBecause you're accessing sensitive info, we'll send a code to (EMAIL ADDRESS) to verify your identity.\n\n  \nNo code has been sent, trying for an hour, restarted PC, logged out and back into email provider\n\n  \nAny suggestions? ",  
+    "priority": "Low",  
+    "team_assigned": "Social Media Monitoring",  
+    "Sentiment": "Dissatisfied"  
+  },  
+  {  
+    "ticket_title": "My wife just got the \"your computer has been locked up\" virus and which told her to call 833-324-0303. When she called the person, he said he was from Microsoft.",  
+    "date": "2023-03-23",  
+    "content": "Of course I was telling get to restart her computer.\n\nWhen she asked where she could find his site on line, the guy said, \"This is the way we do it --having a site doesn't help.\"\n\nAnyway, she restarted her Apple computer and the warning went away. On my Windows computers this has happened maybe every year or two and shutting off computer has always solved the problem.\n\nAny feedback?\n\nThanks!!",  
+    "priority": "High",  
+    "team_assigned": "Social Media Monitoring",  
+    "Sentiment": "Fine"  
+  }  
+]
